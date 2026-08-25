@@ -1,0 +1,29 @@
+{
+  "brand": "Dowell",
+  "source": "https://www.dowell3dprinter.com",
+  "crawled_at": "2026-08-06T18:20:00Z",
+  "entry_count": 1,
+  "entries": [
+    {
+      "sku": "DW62506000294",
+      "brand": "Dowell",
+      "product_line": "PLA",
+      "material": "PLA",
+      "filament_kind": "Standard",
+      "color_name": "Green",
+      "color_hex": "#15803d",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": 190,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "",
+      "tags": [
+        "MANUAL",
+        "LABEL"
+      ]
+    }
+  ]
+}

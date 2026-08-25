@@ -1,0 +1,85 @@
+{
+  "Polymaker": {
+    "PLA": [
+      "PolyLite PLA",
+      "Polymaker PLA Pro",
+      "PolyLite Metallic PLA Pro",
+      "PolyMax PLA",
+      "CosPLA",
+      "PolySonic PLA",
+      "LW-PLA",
+      "PLA-CF",
+      "Matte PLA for Production",
+      "HT-PLA",
+      "HT-PLA-GF",
+      "HT-PLA Pro",
+      "Wood PLA"
+    ],
+    "Panchroma PLA": [
+      "Panchroma Basic PLA",
+      "Panchroma Matte PLA",
+      "Panchroma Silk PLA",
+      "Panchroma Marble PLA",
+      "Panchroma Starlight PLA",
+      "Panchroma Gradient Matte PLA",
+      "Panchroma Gradient Silk PLA",
+      "Panchroma Dual Matte PLA",
+      "Panchroma Dual Silk PLA"
+    ],
+    "PETG": [
+      "Polymaker PETG",
+      "PolyLite Translucent PETG",
+      "PolyMax PETG"
+    ],
+    "ABS": [
+      "PolyLite ABS",
+      "PolyLite Metallic ABS",
+      "PolyLite Galaxy ABS",
+      "PolyLite Neon ABS",
+      "Polymaker ABS Pro",
+      "Polymaker ABS Max"
+    ],
+    "ASA": [
+      "Polymaker ASA",
+      "Polymaker Galaxy ASA"
+    ],
+    "PC": [
+      "PolyLite PC",
+      "PolyMax PC",
+      "PolyMax PC-FR",
+      "Polymaker PC-ABS",
+      "Polymaker PC-PBT"
+    ],
+    "PA (Nylon)": [
+      "Polymaker CoPA",
+      "Fiberon PA612-CF15",
+      "Fiberon PA6-CF20",
+      "Fiberon PA6-GF25",
+      "Fiberon PA12-CF10",
+      "Fiberon PA612-ESD"
+    ],
+    "PPS": [
+      "Fiberon PPS-CF10",
+      "Fiberon PPS-GF20"
+    ],
+    "PET": [
+      "Fiberon PET-CF17",
+      "Fiberon PET-GF15"
+    ],
+    "TPU": [
+      "PolyFlex TPU90",
+      "PolyFlex TPU95",
+      "PolyFlex TPU95-HF"
+    ],
+    "Support": [
+      "PolySupport for PLA",
+      "PolySupport for PA12",
+      "PolyDissolve S1 (PVA)"
+    ],
+    "Special": [
+      "PolyCast",
+      "PolySmooth",
+      "Panchroma CoPE"
+    ]
+  }
+}

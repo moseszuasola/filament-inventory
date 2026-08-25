@@ -1,0 +1,42 @@
+# --- Secrets & Config ---
+settings.json
+*.env
+.env
+
+# --- Database ---
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# --- Runtime artifacts ---
+.pids/
+logs/
+*.log
+flask.log
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Test cache ---
+.pytest_cache/
+.coverage
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Misc generated ---
+*.bak
+*.tmp

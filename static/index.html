@@ -1,0 +1,1668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Filament Inventory</title>
+    <link rel="stylesheet" href="/static/css/style.css?v=6">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+    </style>
+</head>
+<body>
+
+    <!-- Toast container -->
+    <div id="toast-container"></div>
+
+    <!-- Desktop Sidebar -->
+    <nav id="desktop-sidebar" class="hidden-md">
+        <div class="sidebar-header">
+            <div class="logo-box">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M12 2a10 10 0 0 1 10 10c0 5.523-4.477 10-10 10"></path>
+                    <circle cx="12" cy="12" r="4"></circle>
+                </svg>
+                <div>
+                    <h1>Filament Inventory</h1>
+                    <p class="version">v1.1.0</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="sidebar-nav">
+            <button class="nav-item active" data-tab="dashboard">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                    <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                    <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                    <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                </svg>
+                <span>Dashboard</span>
+            </button>
+            <button class="nav-item" data-tab="inventory">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path>
+                    <path d="m3.3 7 8.7 5 8.7-5"></path>
+                    <path d="M12 22V12"></path>
+                </svg>
+                <span>Inventory</span>
+            </button>
+            <button class="nav-item" data-tab="presets">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"></path>
+                    <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"></path>
+                    <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"></path>
+                </svg>
+                <span>Presets</span>
+            </button>
+            <button class="nav-item" data-tab="catalogs">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                </svg>
+                <span>Catalogs</span>
+            </button>
+            <button class="nav-item" data-tab="shelves">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                    <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                </svg>
+                <span>Shelves</span>
+            </button>
+            <button class="nav-item" data-tab="archive">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 8v13H3V8"></path>
+                    <path d="M1 3h22v5H1z"></path>
+                    <path d="M9 12h6"></path>
+                </svg>
+                <span>Archive</span>
+            </button>
+            <button class="nav-item" data-tab="invoices">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                    <path d="M2 10h20"></path>
+                </svg>
+                <span>Invoices</span>
+            </button>
+            <button class="nav-item" style="margin-bottom:0.5rem;" onclick="openModal('qr-scanner-modal'); startQrScanner();">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="2" width="9" height="9" rx="1"></rect>
+                    <rect x="13" y="2" width="9" height="9" rx="1"></rect>
+                    <rect x="2" y="13" width="9" height="9" rx="1"></rect>
+                    <path d="M13 13h9v9h-9z"></path>
+                </svg>
+                <span>Scan QR</span>
+            </button>
+            <button class="nav-item" data-tab="products">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                <span>Products</span>
+            </button>
+            <button class="nav-item" data-tab="cost">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="12" y1="1" x2="12" y2="23"></line>
+                    <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                </svg>
+                <span>Cost</span>
+            </button>
+            <button class="nav-item" data-tab="settings">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="3"></circle>
+                    <path d="M12 1v6m0 6v6m4.22-10.22 4.24-4.24M6.34 17.66l-4.24 4.24M23 12h-6m-6 0H1m20.24 4.24-4.24-4.24M6.34 6.34 2.1 2.1"></path>
+                </svg>
+                <span>Settings</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Header -->
+    <header id="mobile-header" class="show-md">
+        <div class="header-inner">
+            <div class="logo-box">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M12 2a10 10 0 0 1 10 10c0 5.523-4.477 10-10 10"></path>
+                    <circle cx="12" cy="12" r="4"></circle>
+                </svg>
+                <h1>Filament Inventory</h1>
+            </div>
+            <div id="status-bar">
+                <span id="db-status" class="status-dot" title="Database"></span>
+                <span id="ai-status" class="status-dot" title="AI"></span>
+                <span id="printer-status" class="status-dot" title="Printer"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+        <!-- DASHBOARD -->
+        <section id="tab-dashboard" class="tab-panel active">
+            <div class="page-header">
+                <div>
+                    <p class="eyebrow">Overview</p>
+                    <h2>Dashboard</h2>
+                </div>
+                <div class="header-actions">
+                    <button class="btn btn-primary" onclick="openModal('add-inventory-modal'); refreshHealth();">Add Inventory</button>
+                    <button class="btn btn-secondary" onclick="openModal('batch-add-modal'); loadBatchBrands();">Batch Add</button>
+                </div>
+            </div>
+
+            <div class="grid-2">
+                <div class="card">
+                    <p class="eyebrow">Recent Items</p>
+                    <h3 class="card-title">Latest Spools</h3>
+                    <div id="dashboard-latest-spools"></div>
+                </div>
+
+                <div class="card">
+                    <p class="eyebrow">History</p>
+                    <h3 class="card-title">Recent Usage Logs</h3>
+                    <div id="dashboard-latest-logs"></div>
+                </div>
+            </div>
+
+            <div class="card">
+                <p class="eyebrow">Quick Stats</p>
+                <div class="stats-grid" id="dashboard-stats">
+                    <div class="stat">
+                        <span class="stat-value" id="stat-total-spools">0</span>
+                        <span class="stat-label">Total Spools</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value" id="stat-active-spools">0</span>
+                        <span class="stat-label">Active</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value" id="stat-empty-spools">0</span>
+                        <span class="stat-label">Empty</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value" id="stat-total-logs">0</span>
+                        <span class="stat-label">Total Logs</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" style="margin-top:1rem;">
+                <div class="page-header" style="padding:0;margin-bottom:0.75rem;">
+                    <div>
+                        <p class="eyebrow">Fleet</p>
+                        <h3>My Printers</h3>
+                    </div>
+                    <button class="btn btn-secondary" id="add-machine-btn">Add Printer</button>
+                </div>
+                <div id="machines-grid" style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;align-items:stretch;">
+                    <p class="hint">No printers configured yet.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- INVENTORY -->
+        <section id="tab-inventory" class="tab-panel">
+            <div class="page-header">
+                <div>
+                    <p class="eyebrow">Inventory</p>
+                    <h2>All Spools</h2>
+                </div>
+                <div class="header-actions">
+                    <button class="btn btn-secondary" id="refresh-inventory">Refresh</button>
+                    <button class="btn btn-secondary" onclick="openModal('batch-add-modal'); loadBatchBrands();">Batch Add</button>
+                    <button class="btn btn-primary" id="open-add-inventory">Add Inventory</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="toolbar">
+                    <div class="search-box">
+                        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.3-4.3"></path>
+                        </svg>
+                        <input id="inventory-filter" type="search" placeholder="Search by id, brand, color…">
+                    </div>
+                    <select id="inventory-brand-filter" class="select-inline">
+                        <option value="">All brands</option>
+                    </select>
+                    <button class="btn btn-secondary" id="inventory-duplicate-btn">Find Duplicates</button>
+                    <button class="btn btn-primary" id="inventory-printer-filter-btn">In Printers</button>
+                    <button class="btn btn-ghost" id="inventory-view-toggle" title="Switch view">🗂️ Cards</button>
+                </div>
+                <p class="hint" style="margin-top:0.5rem;"
+                >Legend: <span class="badge badge-info" style="font-size:0.7rem;padding:2px 6px;">🖨️ Office</span> = filament currently loaded in printer slot</p>
+                <div id="inventory-list"></div>
+            </div>
+        </section>
+
+        <!-- PRESETS -->
+        <section id="tab-presets" class="tab-panel">
+            <div class="page-header">
+                <div>
+                    <p class="eyebrow">Configuration</p>
+                    <h2>Print Presets</h2>
+                </div>
+                <div class="header-actions">
+                    <button class="btn btn-primary" id="open-add-preset">Add Preset</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div id="preset-list"></div>
+            </div>
+        </section>
+
+        <!-- ARCHIVE -->
+        <section id="tab-archive" class="tab-panel">
+            <div class="page-header">
+                <div>
+                    <p class="eyebrow">Archive</p>
+                    <h2>Archived Spools</h2>
+                </div>
+                <div class="header-actions">
+                    <button class="btn btn-secondary" id="refresh-archive">Refresh</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="toolbar">
+                    <div class="search-box">
+                        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.3-4.3"></path>
+                        </svg>
+                        <input id="archive-filter" type="search" placeholder="Search archived spools…">
+                    </div>
+                </div>
+                <div id="archive-list"></div>
+                <p id="archive-empty" class="empty-state hidden">No archived spools.</p>
+            </div>
+        </section>
+
+        <!-- SHELVES -->
+        <section id="tab-shelves" class="tab-panel">
+            <div class="page-header">
+                <div>
+                    <p class="eyebrow">Storage</p>
+                    <h2>Shelves</h2>
+                </div>
+                <div class="header-actions">
+                    <button class="btn btn-secondary" id="refresh-shelves">Refresh</button>
+                    <button class="btn btn-primary" id="open-add-shelf">Add Shelf</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="toolbar">
+                    <div class="search-box">
+                        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.3-4.3"></path>
+                        </svg>
+                        <input id="shelves-filter" type="search" placeholder="Search shelves…">
+                    </div>
+                </div>
+                <div id="shelves-list"></div>
+                <p id="shelves-empty" class="empty-state hidden">No shelves yet.</p>
+            </div>
+        </section>
+
+        <!-- COST CALCULATOR -->
+        <section id="tab-cost" class="tab-panel">
+            <div class="page-header">
+                <div>
+                    <p class="eyebrow">Estimation</p>
+                    <h2>Print Job Cost Calculator</h2>
+                </div>
+            </div>
+            <div class="card" style="margin-bottom:1rem;">
+                <p class="eyebrow">Cost Settings</p>
+                <div class="form-grid">
+                    <label class="form-field">
+                        <span class="label-text">Filament Margin (default 2)</span>
+                        <input id="cost-filament-margin" type="number" step="0.1" value="2" placeholder="2">
+                    </label>
+                    <label class="form-field">
+                        <span class="label-text">Electricity Margin (default 1.5)</span>
+                        <input id="cost-elec-margin" type="number" step="0.1" value="1.5" placeholder="1.5">
+                    </label>
+                <label class="form-field">
+                    <span class="label-text">Electricity Rate (₱/hr)</span>
+                    <input id="cost-elec-rate" type="number" step="0.01" value="15" placeholder="15">
+                </label>
+                <label class="form-field">
+                    <span class="label-text">Packaging Cost (₱)</span>
+                    <input id="cost-packaging" type="number" step="0.01" value="0" placeholder="0">
+                </label>
+                <label class="form-field">
+                    <span class="label-text">Platform Fee (%)</span>
+                    <input id="cost-platform-fee" type="number" step="0.1" value="0" placeholder="e.g. 25">
+                </label>
+                </div>
+            </div>
+            <p class="eyebrow">Materials</p>
+            <div id="cost-materials-list">
+                <p class="hint">No materials yet. Click "+ Add Material" to begin.</p>
+            </div>
+            <button id="cost-add-material-btn" class="btn btn-ghost" style="margin:0.5rem 0 1rem;">+ Add Material</button>
+            <hr class="divider">
+            <p class="eyebrow">Other Materials (Keychain, Box, Paint, etc.)</p>
+            <div id="cost-extras-list"></div>
+            <button id="cost-add-extra-btn" class="btn btn-ghost" style="margin:0.5rem 0 1rem;">+ Add Other Material</button>
+            <div class="card" style="margin-bottom:1rem;">
+                <p class="eyebrow">Cost Summary</p>
+                <div class="form-grid" style="gap:0.5rem;">
+                    <div>
+                        <p class="hint" style="margin:0;">Filament Cost</p>
+                        <p id="cost-filament-total" style="margin:0; font-weight:600;">₱0.00</p>
+                    </div>
+                    <div>
+                        <p class="hint" style="margin:0;">Electricity Cost</p>
+                        <p id="cost-electricity-total" style="margin:0; font-weight:600;">₱0.00</p>
+                    </div>
+                    <div>
+                        <p class="hint" style="margin:0;">Packaging</p>
+                        <p id="cost-packaging-display" style="margin:0; font-weight:600;">₱0.00</p>
+                    </div>
+                    <div>
+                        <p class="hint" style="margin:0;">Other Materials</p>
+                        <p id="cost-extras-total" style="margin:0; font-weight:600;">₱0.00</p>
+                    </div>
+                    <div>
+                        <p class="hint" style="margin:0;">Total Grams</p>
+                        <p id="cost-total-grams" style="margin:0; font-weight:600;">0g</p>
+                    </div>
+                    <div>
+                        <p class="hint" style="margin:0;">Total Hours</p>
+                        <p id="cost-total-hours" style="margin:0; font-weight:600;">0h</p>
+                    </div>
+                    <div>
+                        <p class="hint" style="margin:0; font-weight:700; color:#1a7f37;">Raw Material Cost</p>
+                        <p id="cost-raw-total" style="margin:0; font-size:1.1rem; font-weight:700; color:#1a7f37;">₱0.00</p>
+                    </div>
+                    <div>
+                        <p class="hint" style="margin:0; font-weight:700;">Computed Cost (×2)</p>
+                        <p id="cost-computed-total" style="margin:0; font-size:1.25rem; font-weight:700;">₱0.00</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card" style="margin-bottom:1rem; background:#f0f9ff; border:1px solid #bae6fd;">
+                <div style="display:flex; align-items:center; justify-content:space-between;">
+                    <div>
+                        <p class="hint" style="margin:0;">Online Selling Price</p>
+                        <p id="cost-online-total" style="margin:0; font-size:1.5rem; font-weight:700; color:#0284c7;">₱0.00</p>
+                    </div>
+                    <p class="hint" style="margin:0; font-size:0.8rem; max-width:180px; text-align:right;">
+                        Actual cost + platform fee%
+                    </p>
+                </div>
+            </div>
+            <div class="form-grid" style="margin-bottom:1rem;">
+                <label class="form-field">
+                    <span class="label-text">Product Name</span>
+                    <input id="cost-product-name" type="text" placeholder="e.g. Baby Yoda Figurine">
+                </label>
+                <label class="form-field" style="grid-column: 1 / -1;">
+                    <span class="label-text">Description (optional)</span>
+                    <textarea id="cost-product-desc" rows="2" placeholder="e.g. 0.2mm layer height, supports, notes…" style="resize:vertical;"></textarea>
+                </label>
+                <label class="form-field">
+                    <span class="label-text">Actual Cost (₱) — override computed</span>
+                    <input id="cost-actual-cost" type="number" step="0.01" placeholder="Leave blank to use computed" oninput="if(window.computeCost)computeCost()">
+                </label>
+                <label class="form-field">
+                    <span class="label-text">Platform Fee (%)</span>
+                    <input id="cost-platform-fee" type="number" step="0.1" value="0" placeholder="e.g. 25" oninput="if(window.computeCost)computeCost()">
+                </label>
+            </div>
+            <button id="cost-save-product-btn" class="btn btn-primary">Save Product</button>
+        </section>
+
+        <!-- PRODUCTS -->
+        <section id="tab-products" class="tab-panel">
+            <div class="page-header">
+                <div>
+                    <p class="eyebrow">Catalog</p>
+                    <h2>Saved Products</h2>
+                </div>
+            </div>
+            <div class="table-controls" style="margin-bottom:0.75rem;">
+                <div class="search-wrap">
+                    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.3-4.3"></path>
+                    </svg>
+                    <input id="products-filter" type="search" placeholder="Search products…">
+                </div>
+            </div>
+            <div id="products-list"></div>
+            <p id="products-empty" class="empty-state hidden">No saved products yet.</p>
+        </section>
+
+        <!-- CATALOGS -->
+        <section id="tab-catalogs" class="tab-panel">
+            <div class="page-header">
+                <div>
+                    <p class="eyebrow">Reference</p>
+                    <h2>Filament Catalogs</h2>
+                </div>
+            </div>
+            <div class="form-grid" style="margin-bottom:1rem;">
+                <label class="form-field">
+                    <span class="label-text">Brand</span>
+                    <select id="catalog-brand-select">
+                        <option value="">All brands</option>
+                    </select>
+                </label>
+                <label class="form-field">
+                    <span class="label-text">Material</span>
+                    <select id="catalog-material-select">
+                        <option value="">All materials</option>
+                    </select>
+                </label>
+                <label class="form-field">
+                    <span class="label-text">Kind</span>
+                    <select id="catalog-kind-select">
+                        <option value="">All kinds</option>
+                    </select>
+                </label>
+                <div class="search-wrap" style="align-self:end;">
+                    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.3-4.3"></path>
+                    </svg>
+                    <input id="catalog-search-input" type="search" placeholder="Search SKU, color, line…">
+                </div>
+            </div>
+            <p id="catalog-status" class="hint" style="margin-bottom:0.75rem;"></p>
+            <div id="catalog-results-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;"></div>
+            <p id="catalog-empty" class="empty-state hidden">Select a brand to browse catalog.</p>
+        </section>
+
+        <!-- INVOICES -->
+        <section id="tab-invoices" class="tab-panel">
+            <div class="page-header">
+                <div>
+                    <p class="eyebrow">Billing</p>
+                    <h2>Invoices</h2>
+                </div>
+                <button id="create-invoice-btn" class="btn btn-primary">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;vertical-align:middle;margin-right:4px;">
+                        <line x1="12" y1="5" x2="12" y2="19"></line>
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                    </svg>
+                    New Invoice
+                </button>
+            </div>
+            <div class="table-controls" style="margin-bottom:0.75rem;">
+                <div class="search-wrap">
+                    <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.3-4.3"></path>
+                    </svg>
+                    <input id="invoices-filter" type="search" placeholder="Search invoices…">
+                </div>
+            </div>
+            <div id="invoices-list"></div>
+            <p id="invoices-empty" class="empty-state hidden">No invoices yet.</p>
+        </section>
+
+        <!-- SETTINGS -->
+        <section id="tab-settings" class="tab-panel">
+            <div class="page-header">
+                <div>
+                    <p class="eyebrow">Preferences</p>
+                    <h2>Settings</h2>
+                </div>
+            </div>
+
+            <div class="grid-2">
+                <div class="card">
+                    <p class="eyebrow">AI Provider</p>
+                    <h3 class="card-title">Label Scanning</h3>
+                    <p class="help-text">Choose how spool labels are scanned. Manual entry works regardless. AI is optional.</p>
+
+                    <form id="settings-ai-form">
+                        <label class="form-field">
+                            <span class="label-text">AI Provider</span>
+                            <select name="ai_provider" id="ai-provider-select">
+                                <option value="none">None — Manual entry only</option>
+                                <option value="gemini">Gemini Flash (cloud, free)</option>
+                                <option value="ollama">Ollama (local or cloud host)</option>
+                            </select>
+                        </label>
+
+                        <div id="gemini-config" class="provider-config hidden">
+                            <label class="form-field">
+                                <span class="label-text">Google AI Studio API Key</span>
+                                <input name="gemini_api_key" type="password" placeholder="AIzaSy…">
+                                <span class="hint">Get a free key at <a href="https://aistudio.google.com" target="_blank" class="link">aistudio.google.com</a>.</span>
+                            </label>
+                            <label class="form-field">
+                                <span class="label-text">Gemini Model</span>
+                                <select name="gemini_model" id="gemini-model-select">
+                                    <option value="">Loading models…</option>
+                                </select>
+                                <span id="gemini-model-status" class="hint"></span>
+                            </label>
+                        </div>
+
+                        <div id="ollama-config" class="provider-config hidden">
+                            <label class="form-field">
+                                <span class="label-text">Ollama Host URL</span>
+                                <div class="input-row">
+                                    <input name="ollama_host" id="ollama-host-input" placeholder="http://localhost:11434" style="flex:1">
+                                    <button type="button" class="btn btn-secondary" id="refresh-ollama-models">Refresh</button>
+                                </div>
+                                <span class="hint">Local: http://localhost:11434 · Cloud/Remote: your server URL</span>
+                            </label>
+                            <label class="form-field">
+                                <span class="label-text">Vision Model</span>
+                                <select name="ollama_model" id="ollama-model-select">
+                                    <option value="">Enter a host and click Refresh</option>
+                                </select>
+                                <span id="ollama-model-status" class="hint"></span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Save AI Settings</button>
+                        <span id="ai-save-status" class="hint"></span>
+                    </form>
+                </div>
+
+                <div class="card">
+                    <p class="eyebrow">Printer</p>
+                    <h3 class="card-title">Label Printer</h3>
+
+                    <form id="settings-printer-form">
+                        <label class="form-field">
+                            <span class="label-text">Printer Driver</span>
+                            <select name="printer_driver" id="printer-driver-select">
+                                <option value="image">Save PNG/SVG file</option>
+                                <option value="niimbot">Niimbot B21 (Bluetooth)</option>
+                            </select>
+                        </label>
+
+                        <div id="niimbot-config" class="provider-config hidden">
+                            <label class="form-field">
+                                <span class="label-text">Niimbot B21 MAC Address</span>
+                                <div class="input-row">
+                                    <input name="niimbot_mac" id="niimbot-mac-input" placeholder="AA:BB:CC:DD:EE:FF">
+                                    <button type="button" class="btn btn-secondary" id="scan-printers-btn">Scan</button>
+                                </div>
+                                <span class="hint">Click Scan to find nearby Niimbot printers. Pick one from the list, or type the MAC manually.</span>
+                            </label>
+                            <label class="form-field">
+                                <span class="label-text">Discovered Printers</span>
+                                <select id="discovered-printers" disabled>
+                                    <option value="">None found yet</option>
+                                </select>
+                                <span id="scan-status" class="hint"></span>
+                            </label>
+
+                            <label class="form-field">
+                                <span class="label-text">Label Size (mm)</span>
+                                <select name="niimbot_label_size" id="niimbot-label-size">
+                                    <option value="50x30">50 x 30 (landscape)</option>
+                                    <option value="30x50">30 x 50 (portrait)</option>
+                                </select>
+                                <span class="hint">Pick the size of the loaded label roll. 50×30 prints sideways; 30×50 prints upright.</span>
+                            </label>
+
+                            <label class="form-field">
+                                <span class="label-text">Print Density</span>
+                                <select name="niimbot_density" id="niimbot-density">
+                                    <option value="1">Light</option>
+                                    <option value="2">Normal</option>
+                                    <option value="3" selected>Dark</option>
+                                    <option value="4">Darker</option>
+                                    <option value="5">Darkest</option>
+                                </select>
+                                <span class="hint">Higher values print darker but may smudge on some labels.</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Save Printer Settings</button>
+                        <span id="printer-save-status" class="hint"></span>
+                    </form>
+                </div>
+
+                <div class="card">
+                    <p class="eyebrow">Online</p>
+                    <h3 class="card-title">Public Tunnel</h3>
+                    <p class="help-text">Make your inventory accessible from your phone when your Mac is on.</p>
+
+                    <form id="settings-tunnel-form">
+                        <label class="form-field">
+                            <span class="label-text">Tunnel Type</span>
+                            <select name="tunnel_type" id="tunnel-type-select">
+                                <option value="">None — Local only</option>
+                                <option value="cloudflared">Cloudflare Tunnel (free, permanent URL)</option>
+                                <option value="ngrok">ngrok (quick, random URL)</option>
+                            </select>
+                            <span class="hint">Pick a tunnel to expose the app to the internet. Requires <a href="https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/get-started/" target="_blank" class="link">cloudflared</a> or <a href="https://ngrok.com/download" target="_blank" class="link">ngrok</a> installed.</span>
+                        </label>
+
+                        <div id="cloudflared-config" class="provider-config hidden">
+                            <label class="form-field">
+                                <span class="label-text">Tunnel Name</span>
+                                <input name="tunnel_name" id="tunnel-name-input" placeholder="filament" value="filament">
+                                <span class="hint">Name of the Cloudflare tunnel you created.</span>
+                            </label>
+                        </div>
+
+                        <label class="form-field">
+                            <span class="label-text">Public URL (optional)</span>
+                            <input name="base_url" id="base-url-input" placeholder="https://filament.example.com" type="url">
+                            <span class="hint">If filled, QR codes will link here so any phone camera can view spools/shelves without the app.</span>
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-text">Local Port</span>
+                            <input name="tunnel_port" id="tunnel-port-input" type="number" value="5001" min="1" max="65535">
+                            <span class="hint">Port the Flask app runs on.</span>
+                        </label>
+
+                        <button type="submit" class="btn btn-primary">Save Tunnel Settings</button>
+                        <span id="tunnel-save-status" class="hint"></span>
+                        <p id="last-tunnel-url" class="hint" style="margin-top:.5rem;"></p>
+                    </form>
+                </div>
+
+                <div class="card">
+                    <p class="eyebrow">Data</p>
+                    <h3 class="card-title">Backup & Restore</h3>
+                    <p class="help-text">Export your database to a .db file. If your device fails, import the file to restore everything.</p>
+
+                    <div class="backup-actions">
+                        <button id="backup-export-btn" class="btn btn-secondary">Export Backup</button>
+                        <label class="btn btn-secondary">
+                            Import Backup
+                            <input id="backup-import-input" type="file" accept=".db" hidden>
+                        </label>
+                    </div>
+
+                    <p id="backup-status" class="hint"></p>
+                    <p id="last-backup-info" class="hint"></p>
+
+                    <hr class="divider">
+
+                    <label class="form-field inline">
+                        <span class="label-text">Backup Reminder (days, 0 = off)</span>
+                        <input id="backup-reminder-days" type="number" min="0" max="365" value="7">
+                    </label>
+
+                    <button id="save-reminder-btn" class="btn btn-ghost">Save Reminder</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Mobile Bottom Nav -->
+    <nav id="mobile-nav" class="show-md">
+        <button class="nav-item active" data-tab="dashboard">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+            </svg>
+            <span>Dash</span>
+        </button>
+        <button class="nav-item" data-tab="inventory">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"></path>
+                <path d="M12 22V12"></path>
+            </svg>
+            <span>Inventory</span>
+        </button>
+        <button class="nav-item" data-tab="presets">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"></path>
+            </svg>
+            <span>Presets</span>
+        </button>
+        <button class="nav-item" data-tab="cost">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="12" y1="1" x2="12" y2="23"></line>
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+            </svg>
+            <span>Cost</span>
+        </button>
+        <button class="nav-item" data-tab="invoices">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                <path d="M2 10h20"></path>
+            </svg>
+            <span>Invoices</span>
+        </button>
+        <button class="nav-item" data-tab="products">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <span>Products</span>
+        </button>
+        <button class="nav-item" data-tab="catalogs">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+            </svg>
+            <span>Catalogs</span>
+        </button>
+        <button class="nav-item" data-tab="settings">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="3"></circle>
+                <path d="M12 1v6m0 6v6m4.22-10.22 4.24-4.24M6.34 17.66l-4.24 4.24M23 12h-6m-6 0H1m20.24 4.24-4.24-4.24M6.34 6.34 2.1 2.1"></path>
+            </svg>
+            <span>Settings</span>
+        </button>
+        <button class="nav-item" onclick="openModal('qr-scanner-modal'); startQrScanner();">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="9" height="9" rx="1"></rect>
+                <rect x="13" y="2" width="9" height="9" rx="1"></rect>
+                <rect x="2" y="13" width="9" height="9" rx="1"></rect>
+                <path d="M13 13h9v9h-9z"></path>
+            </svg>
+            <span>Scan</span>
+        </button>
+    </nav>
+
+    <!-- Add Inventory Modal -->
+    <div id="add-inventory-modal" class="modal hidden" data-modal-persistent="true">
+        <div class="modal-card modal-lg">
+            <div class="modal-header">
+                <h3>Add Inventory</h3>
+                <button class="close" onclick="closeModal('add-inventory-modal')">×</button>
+            </div>
+            <div class="modal-body">
+                <!-- Step 1: Brand selection drives the rest of the flow -->
+                <div id="brand-step" class="provider-config">
+                    <p class="eyebrow">1. Choose Brand</p>
+                    <p class="help-text">Pick the spool's manufacturer. Catalog brands let you search by SKU; generic brands use manual entry.</p>
+                    <div class="form-grid">
+                        <label class="form-field">
+                            <span class="label-text">Brand <span class="required">*</span></span>
+                            <select id="brand-select" required>
+                                <option value="" disabled selected>Select brand…</option>
+                            </select>
+                        </label>
+                        <label class="form-field">
+                            <span class="label-text">Spool ID Prefix</span>
+                            <input id="brand-prefix" type="text" placeholder="Auto" readonly>
+                        </label>
+                    </div>
+                </div>
+
+                <hr class="divider">
+
+                <!-- Brand catalog picker (shown when a catalog brand is selected) -->
+                <div id="catalog-picker-area" class="provider-config hidden">
+                    <p class="eyebrow">2. Add from Brand Catalog</p>
+                    <p class="help-text">Search the brand catalog by SKU, color, or product line, then click a result to auto-fill.</p>
+                    <div class="form-field">
+                        <span class="label-text">Search Catalog</span>
+                        <input id="catalog-search" type="search" placeholder="SKU, color, line, material…">
+                    </div>
+                    <div id="catalog-results" class="catalog-results"></div>
+                    <p id="catalog-status" class="hint"></p>
+                </div>
+
+                <hr id="catalog-divider" class="divider hidden">
+
+                <!-- AI banner -->
+                <div id="ai-banner" class="ai-banner">
+                    <div class="ai-banner-text">
+                        <strong>Tip:</strong> You can upload a spool label photo and the AI will auto-fill this form.
+                        <span id="ai-banner-disabled"><a href="#" class="link" onclick="goToSettings();return false;">Enable AI in Settings</a> to use this feature.</span>
+                        <span id="ai-banner-enabled" class="hidden">AI is ready — use the upload area below.</span>
+                    </div>
+                </div>
+
+                <!-- Pre-print label (works without AI) -->
+                <div id="preprint-area" class="provider-config">
+                    <p class="eyebrow">Print Label First</p>
+                    <p class="help-text">Don't have the data yet? Generate an ID, print a blank QR label, stick it on the spool, then scan it later.</p>
+                    <div class="input-row">
+                        <input id="preprint-spool-id" placeholder="e.g. FIL-2026-001" style="flex:1">
+                        <button type="button" class="btn btn-secondary" id="generate-id-btn">Generate ID</button>
+                        <button type="button" class="btn btn-secondary" id="print-pending-btn">Print Label</button>
+                    </div>
+                    <p id="preprint-status" class="hint"></p>
+                </div>
+
+                <div id="shelf-label-area" class="provider-config">
+                    <p class="eyebrow">Print Shelf Label</p>
+                    <p class="help-text">Generate a QR label for a shelf or bin. Scanning it from Add Inventory fills the Location field.</p>
+                    <div class="input-row">
+                        <input id="shelf-location-input" placeholder="e.g. Shelf A3" style="flex:1">
+                        <button type="button" class="btn btn-secondary" id="print-shelf-btn">Print Shelf Label</button>
+                    </div>
+                    <p id="shelf-print-status" class="hint"></p>
+                </div>
+
+                <hr class="divider">
+
+                <!-- AI upload (hidden when AI not configured) -->
+                <div id="ai-upload-area" class="provider-config hidden">
+                    <p class="eyebrow">Auto-fill from Label Photo</p>
+                    <p class="help-text">Upload a photo, or paste a Google Drive shareable link. The image is sent to the AI and is <strong>not saved</strong> on this device.</p>
+
+                    <div class="form-field">
+                        <span class="label-text">Option 1 — Upload from this device</span>
+                        <div class="upload-area" id="ai-upload-trigger">
+                            <input id="ai-image-input" type="file" accept="image/*" hidden>
+                            <label for="ai-image-input" class="upload-label">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="17 8 12 3 7 8"></polyline>
+                                    <path d="M12 3v12"></path>
+                                </svg>
+                                <span id="ai-file-label">Choose label photo</span>
+                            </label>
+                        </div>
+                        <p id="ai-file-name" class="hint"></p>
+                    </div>
+
+                    <div class="form-field">
+                        <span class="label-text">Option 2 — Google Drive shareable link</span>
+                        <input id="ai-url-input" type="url" placeholder="https://drive.google.com/file/d/.../view?usp=sharing">
+                        <p class="hint">Paste a <em>Anyone with the link</em> Google Drive URL.</p>
+                    </div>
+
+                    <button id="ai-extract-btn" class="btn btn-secondary btn-block">Extract with AI</button>
+                    <pre id="ai-result" class="code-out"></pre>
+                </div>
+
+                <hr class="divider">
+
+                <form id="add-spool-form" data-mode="add" data-edit-id="">
+                    <p class="eyebrow" id="spool-form-section-title">Spool Details</p>
+                    <div class="form-grid">
+                        <label class="form-field">
+                            <span class="label-text">Spool ID <span class="required">*</span></span>
+                            <input name="spool_id" id="spool-id-input" required placeholder="FIL-2026-001">
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-text">Quantity</span>
+                            <input name="quantity" id="spool-quantity" type="number" min="1" max="50" value="1">
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-text">Brand <span class="required">*</span></span>
+                            <input name="brand" id="spool-brand" required placeholder="e.g. Polymaker" list="brand-options">
+                            <datalist id="brand-options"></datalist>
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-text">Product Line / Series</span>
+                            <input name="product_line" id="spool-product-line" placeholder="e.g. PolyLite PLA" list="product-line-options">
+                            <datalist id="product-line-options"></datalist>
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-text">Material <span class="required">*</span></span>
+                            <input name="material" id="spool-material" required placeholder="e.g. PLA" list="material-options">
+                            <datalist id="material-options">
+                                <option value="PLA">
+                                <option value="PETG">
+                                <option value="ABS">
+                                <option value="ASA">
+                                <option value="PC">
+                                <option value="PA (Nylon)">
+                                <option value="PPS">
+                                <option value="TPU">
+                                <option value="PVA">
+                                <option value="CoPE">
+                            </datalist>
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-text">Finish / Kind <span class="required">*</span></span>
+                            <select name="filament_kind" required id="filament-kind-select">
+                                <option value="Standard">Standard</option>
+                                <option value="Matte">Matte</option>
+                                <option value="Silk">Silk</option>
+                                <option value="Transparent/Clear">Transparent / Clear</option>
+                                <option value="Glow in the Dark">Glow in the Dark</option>
+                                <option value="Wood">Wood</option>
+                                <option value="Carbon Fiber">Carbon Fiber</option>
+                                <option value="Marble">Marble</option>
+                                <option value="Metallic">Metallic</option>
+                                <option value="Glitter">Glitter</option>
+                                <option value="Rainbow/Multicolor">Rainbow / Multicolor</option>
+                                <option value="Dual-Color">Dual-Color</option>
+                                <option value="Temperature-Change">Temperature-Change</option>
+                                <option value="Sandstone">Sandstone</option>
+                                <option value="Frosted">Frosted</option>
+                            </select>
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-text">Color Name <span class="required">*</span></span>
+                            <input name="color_name" required placeholder="e.g. Matte Army Green">
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-text">Color Swatch</span>
+                            <input name="color_hex" type="color" value="#4b5320">
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-text">Initial Net Weight (g) <span class="required">*</span></span>
+                            <input name="initial_net_weight_g" type="number" step="0.01" required value="1000">
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-text">Empty Spool Weight (g)</span>
+                            <input name="empty_spool_weight_g" type="number" step="0.01" placeholder="200 (default)">
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-text">Shelf</span>
+                            <select name="shelf_id" id="spool-shelf-select">
+                                <option value="">— No shelf —</option>
+                            </select>
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-text">Row</span>
+                            <input name="row_ref" id="spool-row" placeholder="e.g. Row 2">
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-text">Slot / Position</span>
+                            <input name="slot_ref" id="spool-slot" placeholder="e.g. Slot 4">
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-text">Location (freeform)</span>
+                            <input name="location" id="spool-location" placeholder="e.g. Shelf A Row 2" value="Shelf">
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-text">Preset</span>
+                            <select name="print_setting_id"><option value="">None</option></select>
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-text">Gross Weight on Scale (g)</span>
+                            <input name="gross_weight_g" type="number" step="0.01" placeholder="Optional — overrides current">
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-text">Purchase Price (₱)</span>
+                            <input name="purchase_price" type="number" step="0.01" placeholder="e.g. 850">
+                        </label>
+                    </div>
+
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-ghost" onclick="closeModal('add-inventory-modal')">Cancel</button>
+                        <button type="submit" class="btn btn-primary" id="spool-form-submit-btn">Save Inventory</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add Success Modal (post-save actions) -->
+    <div id="add-success-modal" class="modal hidden" data-modal-persistent="true">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3>Item Saved</h3>
+                <button class="close" onclick="closeModal('add-success-modal')">&times;</button>
+            </div>
+            <div id="add-success-body" class="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Preset Modal (Add/Edit) -->
+    <div id="preset-modal" class="modal hidden" data-modal-persistent="true">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3 id="preset-modal-title">Add Preset</h3>
+                <button class="close" onclick="closeModal('preset-modal')">×</button>
+            </div>
+            <div class="modal-body">
+                <form id="preset-form">
+                    <input type="hidden" name="id" id="preset-id">
+                    <div class="form-grid">
+                        <label class="form-field">
+                            <span class="label-text">Preset Name <span class="required">*</span></span>
+                            <input name="preset_name" required placeholder="e.g. Polymaker PLA High Speed">
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-text">Nozzle Temp (°C) <span class="required">*</span></span>
+                            <input name="nozzle_temp_c" type="number" required value="210">
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-text">Bed Temp (°C) <span class="required">*</span></span>
+                            <input name="bed_temp_c" type="number" required value="60">
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-text">Fan Speed (%)</span>
+                            <input name="fan_speed_pct" type="number" value="100">
+                        </label>
+
+                        <label class="form-field">
+                            <span class="label-text">Print Speed (mm/s)</span>
+                            <input name="print_speed_mm_s" type="number" placeholder="optional">
+                        </label>
+
+                        <label class="form-field full-width">
+                            <span class="label-text">Notes</span>
+                            <textarea name="notes" placeholder="e.g. Requires glue stick"></textarea>
+                        </label>
+                    </div>
+
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-ghost" onclick="closeModal('preset-modal')">Cancel</button>
+                        <button type="submit" class="btn btn-primary">Save Preset</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Batch Add Modal -->
+    <div id="batch-add-modal" class="modal hidden" data-modal-persistent="true">
+        <div class="modal-card modal-lg">
+            <div class="modal-header">
+                <h3>Batch Add</h3>
+                <button class="close" onclick="closeModal('batch-add-modal')">×</button>
+            </div>
+            <div class="modal-body">
+                <!-- Step 1: Pick brand and fill method -->
+                <div id="batch-step-1">
+                    <p class="eyebrow">Step 1 — Batch Setup</p>
+                    <p class="help-text">Pick a brand and how you want to fill each spool. Each spool is created in inventory immediately; labels are printed at the end.</p>
+                    <div class="form-grid">
+                        <label class="form-field">
+                            <span class="label-text">Brand</span>
+                            <select id="batch-brand-select" required>
+                                <option value="" disabled selected>Select brand…</option>
+                            </select>
+                        </label>
+                        <label class="form-field">
+                            <span class="label-text">Quantity</span>
+                            <input id="batch-quantity" type="number" min="1" max="50" value="5">
+                        </label>
+                        <label class="form-field">
+                            <span class="label-text">Spool ID Prefix</span>
+                            <input id="batch-prefix" type="text" value="FIL" readonly>
+                        </label>
+                        <label class="form-field">
+                            <span class="label-text">Fill Method</span>
+                            <select id="batch-step1-fill-method">
+                                <option value="ai">AI label photo per spool</option>
+                                <option value="catalog">Brand catalog per spool</option>
+                                <option value="manual">Manual entry per spool</option>
+                            </select>
+                        </label>
+                    </div>
+                    <div id="batch-print-status" class="hint"></div>
+                    <div class="modal-footer" style="margin-top:1rem; padding:0;">
+                        <button type="button" class="btn btn-ghost" onclick="closeModal('batch-add-modal')">Cancel</button>
+                        <button type="button" class="btn btn-primary" id="batch-print-btn">Start Batch</button>
+                    </div>
+                </div>
+
+                <!-- Step 2: Fill each spool -->
+                <div id="batch-step-2" class="hidden">
+                    <p class="eyebrow">Step 2 — Fill Each Spool</p>
+                    <p class="help-text">Fill the details for this spool. It is saved to inventory immediately; labels are printed in Step 3.</p>
+
+                    <label class="form-field">
+                        <span class="label-text">Spool</span>
+                        <select id="batch-pending-select"></select>
+                    </label>
+
+                    <!-- AI panel -->
+                    <div id="batch-ai-panel">
+                        <label class="form-field">
+                            <span class="label-text">Photo</span>
+                            <input id="batch-scan-file" type="file" accept="image/*">
+                        </label>
+                        <button type="button" class="btn btn-secondary btn-block" id="batch-scan-btn">Extract with AI</button>
+                        <pre id="batch-scan-result" class="code-out"></pre>
+                    </div>
+
+                    <!-- Catalog panel -->
+                    <div id="batch-catalog-panel" class="hidden">
+                        <p class="eyebrow">Search Brand Catalog</p>
+                        <div class="form-field">
+                            <input id="batch-catalog-search" type="search" placeholder="SKU, color, line, material…">
+                        </div>
+                        <div id="batch-catalog-results" class="catalog-results"></div>
+                        <p id="batch-catalog-status" class="hint"></p>
+                    </div>
+
+                    <!-- Manual panel -->
+                    <div id="batch-manual-panel" class="hidden">
+                        <p class="eyebrow">Manual Entry</p>
+                        <p class="help-text">Enter the spool details by hand, then click Approve.</p>
+                    </div>
+
+                    <hr class="divider">
+
+                    <div id="batch-scan-fields" class="hidden">
+                        <div class="form-grid">
+                            <label class="form-field">
+                                <span class="label-text">Brand</span>
+                                <input id="batch-scan-brand">
+                            </label>
+                            <label class="form-field">
+                                <span class="label-text">Material</span>
+                                <input id="batch-scan-material">
+                            </label>
+                            <label class="form-field">
+                                <span class="label-text">Product Line</span>
+                                <input id="batch-scan-product-line">
+                            </label>
+                            <label class="form-field">
+                                <span class="label-text">Kind</span>
+                                <select id="batch-scan-kind">
+                                    <option value="Standard">Standard</option>
+                                    <option value="Matte">Matte</option>
+                                    <option value="Silk">Silk</option>
+                                    <option value="Transparent/Clear">Transparent / Clear</option>
+                                    <option value="Glow in the Dark">Glow in the Dark</option>
+                                    <option value="Wood">Wood</option>
+                                    <option value="Carbon Fiber">Carbon Fiber</option>
+                                    <option value="Marble">Marble</option>
+                                    <option value="Metallic">Metallic</option>
+                                    <option value="Glitter">Glitter</option>
+                                    <option value="Rainbow/Multicolor">Rainbow / Multicolor</option>
+                                    <option value="Dual-Color">Dual-Color</option>
+                                    <option value="Temperature-Change">Temperature-Change</option>
+                                    <option value="Sandstone">Sandstone</option>
+                                    <option value="Frosted">Frosted</option>
+                                </select>
+                            </label>
+                            <label class="form-field">
+                                <span class="label-text">Color</span>
+                                <input id="batch-scan-color">
+                            </label>
+                            <label class="form-field">
+                                <span class="label-text">Color Hex</span>
+                                <input id="batch-scan-color-hex" type="color" value="#4b5320">
+                            </label>
+                            <label class="form-field">
+                                <span class="label-text">Net Weight (g)</span>
+                                <input id="batch-scan-weight" type="number" step="0.01">
+                            </label>
+                            <label class="form-field">
+                                <span class="label-text">Empty Spool Weight (g)</span>
+                                <input id="batch-scan-empty-weight" type="number" step="0.01" placeholder="200 (default)">
+                            </label>
+                            <label class="form-field">
+                                <span class="label-text">Location</span>
+                                <input id="batch-scan-location" value="Shelf">
+                            </label>
+                            <label class="form-field">
+                                <span class="label-text">Shelf</span>
+                                <select id="batch-scan-shelf-select">
+                                    <option value="">— No shelf —</option>
+                                </select>
+                            </label>
+                            <label class="form-field">
+                                <span class="label-text">Row</span>
+                                <input id="batch-scan-row" placeholder="e.g. Row 2">
+                            </label>
+                            <label class="form-field">
+                                <span class="label-text">Slot / Position</span>
+                                <input id="batch-scan-slot" placeholder="e.g. Slot 3">
+                            </label>
+                        </div>
+                        <div class="modal-footer" style="margin-top:1rem; padding:0;">
+                            <button type="button" class="btn btn-ghost" id="batch-skip-btn">Skip</button>
+                            <button type="button" class="btn btn-primary" id="batch-approve-btn">Approve &amp; Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3: Print all created labels at once -->
+                <div id="batch-step-3" class="hidden">
+                    <p class="eyebrow">Step 3 — Print Labels</p>
+                    <div id="batch-summary" class="card"></div>
+                    <div id="batch-print-progress" class="hint"></div>
+                    <div class="modal-footer" style="margin-top:1rem; padding:0; justify-content:center; gap:0.5rem; flex-wrap:wrap;">
+                        <button type="button" class="btn btn-primary" id="batch-print-approved-btn">Print All Labels</button>
+                        <button type="button" class="btn btn-secondary" onclick="batchReset(); openModal('batch-add-modal'); loadBatchBrands();">Start Another Batch</button>
+                        <button type="button" class="btn btn-ghost" onclick="closeModal('batch-add-modal')">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Spool Actions Modal -->
+    <div id="spool-modal" class="modal hidden" data-modal-persistent="true">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3 id="modal-title">Spool Actions</h3>
+                <button class="close" onclick="closeModal('spool-modal')">×</button>
+            </div>
+            <div id="modal-body" class="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Shelf Modal (Add/Edit) -->
+    <div id="shelf-modal" class="modal hidden" data-modal-persistent="true">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3 id="shelf-modal-title">Add Shelf</h3>
+                <button class="close" onclick="closeModal('shelf-modal')">×</button>
+            </div>
+            <div class="modal-body">
+                <form id="shelf-form">
+                    <input type="hidden" id="shelf-id">
+                    <div class="form-grid">
+                        <label class="form-field">
+                            <span class="label-text">Shelf Name <span class="required">*</span></span>
+                            <input name="name" id="shelf-name" required placeholder="e.g. Shelf A">
+                        </label>
+                        <label class="form-field full-width">
+                            <span class="label-text">Description</span>
+                            <textarea name="description" id="shelf-description" placeholder="e.g. PLA spools, frequently used"></textarea>
+                        </label>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-ghost" onclick="closeModal('shelf-modal')">Cancel</button>
+                        <button type="submit" class="btn btn-primary">Save Shelf</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Shelf Detail Modal -->
+    <div id="shelf-detail-modal" class="modal hidden" data-modal-persistent="true">
+        <div class="modal-card modal-lg">
+            <div class="modal-header">
+                <h3 id="shelf-detail-title">Shelf</h3>
+                <button class="close" onclick="closeModal('shelf-detail-modal')">×</button>
+            </div>
+            <div class="modal-body">
+                <p id="shelf-detail-description" class="help-text"></p>
+                <div class="toolbar" style="margin-top:1rem;">
+                    <div class="search-box">
+                        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.3-4.3"></path>
+                        </svg>
+                        <input id="shelf-spools-filter" type="search" placeholder="Search spools on this shelf…">
+                    </div>
+                    <button type="button" class="btn btn-secondary" id="print-shelf-qr-btn">Print QR Label</button>
+                </div>
+                <div id="shelf-spools-list"></div>
+                <div id="shelf-spools-empty" class="empty-state hidden">No spools on this shelf.</div>
+                <hr class="divider">
+                <p class="eyebrow">Assign Spool to This Shelf</p>
+                <div class="form-grid">
+                    <label class="form-field">
+                        <span class="label-text">Spool</span>
+                        <select id="assign-spool-select"></select>
+                    </label>
+                    <label class="form-field">
+                        <span class="label-text">Row</span>
+                        <input id="assign-row" placeholder="e.g. Row 2">
+                    </label>
+                    <label class="form-field">
+                        <span class="label-text">Slot / Position</span>
+                        <input id="assign-slot" placeholder="e.g. Slot 4">
+                    </label>
+                </div>
+                <div class="modal-footer" style="padding:0; margin-top:1rem;">
+                    <button type="button" class="btn btn-ghost" id="assign-spool-btn">Assign</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Invoice Create Modal -->
+    <div id="invoice-modal" class="modal hidden" data-modal-persistent="true">
+        <div class="modal-card modal-lg">
+            <div class="modal-header">
+                <h3>New Invoice</h3>
+                <button class="close" onclick="closeModal('invoice-modal')">×</button>
+            </div>
+            <div class="modal-body">
+                <div class="form-grid">
+                    <label class="form-field">
+                        <span class="label-text">Invoice #</span>
+                        <input id="inv-number" type="text" readonly>
+                    </label>
+                    <label class="form-field">
+                        <span class="label-text">Customer Name</span>
+                        <input id="inv-customer" type="text" required>
+                    </label>
+                    <label class="form-field">
+                        <span class="label-text">Email</span>
+                        <input id="inv-email" type="email">
+                    </label>
+                    <label class="form-field">
+                        <span class="label-text">Address</span>
+                        <input id="inv-address" type="text">
+                    </label>
+                    <label class="form-field">
+                        <span class="label-text">Due Date</span>
+                        <input id="inv-due" type="date">
+                    </label>
+                </div>
+                <hr class="divider">
+                <p class="eyebrow">Products</p>
+                <div id="inv-items-list"></div>
+                <button id="inv-add-item-btn" class="btn btn-ghost" style="margin-top:0.5rem;">+ Add Product</button>
+                <hr class="divider">
+                <div class="form-grid" style="align-items:end;">
+                    <label class="form-field">
+                        <span class="label-text">Subtotal</span>
+                        <input id="inv-subtotal" type="number" step="0.01" value="0" readonly>
+                    </label>
+                    <label class="form-field">
+                        <span class="label-text">Markup %</span>
+                        <input id="inv-markup" type="number" step="1" value="0">
+                    </label>
+                    <label class="form-field">
+                        <span class="label-text">Total</span>
+                        <input id="inv-total" type="number" step="0.01" value="0" readonly>
+                    </label>
+                </div>
+                <label class="form-field" style="margin-top:0.75rem;">
+                    <span class="label-text">Notes</span>
+                    <textarea id="inv-notes" rows="2"></textarea>
+                </label>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-ghost" onclick="closeModal('invoice-modal')">Cancel</button>
+                <button type="button" class="btn btn-primary" id="save-invoice-btn">Save Invoice</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Invoice Print Modal -->
+    <div id="invoice-print-modal" class="modal hidden" data-modal-persistent="true">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3 id="print-invoice-title">Invoice</h3>
+                <button class="close" onclick="closeModal('invoice-print-modal')">×</button>
+            </div>
+            <div class="modal-body" id="invoice-print-body" style="font-family:ui-monospace, SFMono-Regular, Menlo, monospace; line-height:1.6;">
+                <!-- Filled by JS -->
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-ghost" onclick="closeModal('invoice-print-modal')">Close</button>
+                <button type="button" class="btn btn-primary" id="invoice-print-btn">Print / Save PDF</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Spool Picker Modal -->
+    <div id="spool-picker-modal" class="modal hidden" data-modal-persistent="true">
+        <div class="modal-card modal-lg">
+            <div class="modal-header">
+                <h3>Select Spool</h3>
+                <button class="close" onclick="closeModal('spool-picker-modal')">×</button>
+            </div>
+            <div class="modal-body">
+                <div class="form-grid" style="margin-bottom:0.75rem;">
+                    <label class="form-field">
+                        <span class="label-text">Search</span>
+                        <input id="picker-search" type="search" placeholder="Color, brand, id…">
+                    </label>
+                    <label class="form-field">
+                        <span class="label-text">Brand</span>
+                        <select id="picker-brand-filter"><option value="">All brands</option></select>
+                    </label>
+                    <label class="form-field">
+                        <span class="label-text">Material</span>
+                        <select id="picker-material-filter"><option value="">All materials</option></select>
+                    </label>
+                </div>
+                <div id="picker-results" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:0.5rem;max-height:400px;overflow-y:auto;"></div>
+                <p id="picker-empty" class="empty-state hidden">No spools match.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-ghost" onclick="closeModal('spool-picker-modal')">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Machine Add/Edit Modal -->
+    <div id="machine-modal" class="modal hidden" data-modal-persistent="true">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3 id="machine-modal-title">Add Printer</h3>
+                <button class="close" onclick="closeModal('machine-modal')">×</button>
+            </div>
+            <div class="modal-body">
+                <div class="form-grid">
+                    <label class="form-field">
+                        <span class="label-text">Name <span class="required">*</span></span>
+                        <input id="m-name" type="text" placeholder="e.g. Bambu A1 #1" required>
+                    </label>
+                    <label class="form-field">
+                        <span class="label-text">Brand <span class="required">*</span></span>
+                        <input id="m-brand" type="text" placeholder="e.g. Bambu Lab" required>
+                    </label>
+                    <label class="form-field">
+                        <span class="label-text">Model <span class="required">*</span></span>
+                        <input id="m-model" type="text" placeholder="e.g. A1" required>
+                    </label>
+                    <label class="form-field">
+                        <span class="label-text">Slots</span>
+                        <input id="m-slots" type="number" min="1" max="8" value="4">
+                    </label>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-ghost" onclick="closeModal('machine-modal')">Cancel</button>
+                <button type="button" class="btn btn-primary" id="save-machine-btn">Save Printer</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Slot Assign Modal -->
+    <div id="slot-assign-modal" class="modal hidden" data-modal-persistent="true">
+        <div class="modal-card modal-lg">
+            <div class="modal-header">
+                <h3 id="slot-assign-title">Assign Spool</h3>
+                <button class="close" onclick="closeModal('slot-assign-modal')">×</button>
+            </div>
+            <div class="modal-body">
+                <p class="hint" id="slot-assign-hint">Slot 1</p>
+                <div class="form-grid" style="margin-bottom:0.75rem;">
+                    <label class="form-field">
+                        <span class="label-text">Search</span>
+                        <input id="slot-assign-search" type="search" placeholder="Color, brand, id…">
+                    </label>
+                    <label class="form-field">
+                        <span class="label-text">Brand</span>
+                        <select id="slot-assign-brand-filter"><option value="">All brands</option></select>
+                    </label>
+                    <label class="form-field">
+                        <span class="label-text">Material</span>
+                        <select id="slot-assign-material-filter"><option value="">All materials</option></select>
+                    </label>
+                </div>
+                <div id="slot-assign-results" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:0.5rem;max-height:400px;overflow-y:auto;"></div>
+                <p id="slot-assign-empty" class="empty-state hidden">No spools found.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-danger" id="clear-slot-btn">Clear Slot</button>
+                <button type="button" class="btn btn-ghost" onclick="closeModal('slot-assign-modal')">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Edit Product Modal (Cost Calculator style) -->
+    <div id="product-edit-modal" class="modal hidden" data-modal-persistent="true">
+        <div class="modal-card modal-lg">
+            <div class="modal-header">
+                <h3 id="product-edit-title">Edit Product</h3>
+                <button class="close" onclick="closeModal('product-edit-modal')">×</button>
+            </div>
+            <div class="modal-body">
+                <input type="hidden" id="product-edit-id">
+                <label class="form-field">
+                    <span class="label-text">Product Name</span>
+                    <input id="product-edit-name" type="text" required>
+                </label>
+                <label class="form-field" style="grid-column: 1 / -1;">
+                    <span class="label-text">Description</span>
+                    <textarea id="product-edit-desc" rows="3" placeholder="Enter product description…" style="resize:vertical;"></textarea>
+                </label>
+                <hr class="divider">
+                <p class="eyebrow">Cost Settings</p>
+                <div class="form-grid">
+                    <label class="form-field">
+                        <span class="label-text">Filament Margin (default 2)</span>
+                        <input id="product-edit-filament-margin" type="number" step="0.1" value="2">
+                    </label>
+                    <label class="form-field">
+                        <span class="label-text">Electricity Margin (default 1.5)</span>
+                        <input id="product-edit-elec-margin" type="number" step="0.1" value="1.5">
+                    </label>
+                    <label class="form-field">
+                        <span class="label-text">Electricity Rate (₱/hr)</span>
+                        <input id="product-edit-elec-rate" type="number" step="0.01" value="15">
+                    </label>
+                    <label class="form-field">
+                        <span class="label-text">Packaging Cost (₱)</span>
+                        <input id="product-edit-packaging" type="number" step="0.01" value="0">
+                    </label>
+                </div>
+                <hr class="divider">
+                <p class="eyebrow">Materials</p>
+                <div id="product-edit-materials-list">
+                    <p class="hint">No materials yet. Click "+ Add Material" to begin.</p>
+                </div>
+                <button id="product-edit-add-material-btn" class="btn btn-ghost" style="margin:0.5rem 0 1rem;">+ Add Material</button>
+                <hr class="divider">
+                <p class="eyebrow">Other Materials (Keychain, Box, Paint, etc.)</p>
+                <div id="product-edit-extras-list"></div>
+                <button id="product-edit-add-extra-btn" class="btn btn-ghost" style="margin:0.5rem 0 1rem;">+ Add Other Material</button>
+                <div class="card" style="margin-bottom:1rem;">
+                    <p class="eyebrow">Cost Summary</p>
+                    <div class="form-grid" style="gap:0.5rem;">
+                        <div>
+                            <p class="hint" style="margin:0;">Filament Cost</p>
+                            <p id="product-edit-filament-total" style="margin:0; font-weight:600;">₱0.00</p>
+                        </div>
+                        <div>
+                            <p class="hint" style="margin:0;">Electricity Cost</p>
+                            <p id="product-edit-electricity-total" style="margin:0; font-weight:600;">₱0.00</p>
+                        </div>
+                        <div>
+                            <p class="hint" style="margin:0;">Packaging</p>
+                            <p id="product-edit-packaging-display" style="margin:0; font-weight:600;">₱0.00</p>
+                        </div>
+                        <div>
+                            <p class="hint" style="margin:0;">Other Materials</p>
+                            <p id="product-edit-extras-total" style="margin:0; font-weight:600;">₱0.00</p>
+                        </div>
+                        <div>
+                            <p class="hint" style="margin:0;">Total Grams</p>
+                            <p id="product-edit-total-grams" style="margin:0; font-weight:600;">0g</p>
+                        </div>
+                        <div>
+                            <p class="hint" style="margin:0;">Total Hours</p>
+                            <p id="product-edit-total-hours" style="margin:0; font-weight:600;">0h</p>
+                        </div>
+                        <div>
+                            <p class="hint" style="margin:0; font-weight:700; color:#1a7f37;">Raw Material Cost</p>
+                            <p id="product-edit-raw-total" style="margin:0; font-size:1.1rem; font-weight:700; color:#1a7f37;">₱0.00</p>
+                        </div>
+                        <div>
+                            <p class="hint" style="margin:0; font-weight:700;">Computed Cost (×2)</p>
+                            <p id="product-edit-computed-total" style="margin:0; font-size:1.25rem; font-weight:700;">₱0.00</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-grid" style="margin-bottom:1rem;">
+                    <label class="form-field">
+                        <span class="label-text">Actual Cost (₱) — override computed</span>
+                        <input id="product-edit-actual-cost" type="number" step="0.01" placeholder="Leave blank to use computed" oninput="if(window.computeEditCost)computeEditCost()">
+                    </label>
+                    <label class="form-field">
+                        <span class="label-text">Platform Fee (%)</span>
+                        <input id="product-edit-platform-fee" type="number" step="0.1" value="0" placeholder="e.g. 25" oninput="if(window.computeEditCost)computeEditCost()">
+                    </label>
+                </div>
+                <div class="card" style="margin-bottom:1rem; background:#f0f9ff; border:1px solid #bae6fd;">
+                    <div style="display:flex; align-items:center; justify-content:space-between;">
+                        <div>
+                            <p class="hint" style="margin:0;">Online Selling Price</p>
+                            <p id="product-edit-online-cost" style="margin:0; font-size:1.5rem; font-weight:700; color:#0284c7;">₱0.00</p>
+                        </div>
+                        <p class="hint" style="margin:0; font-size:0.8rem; max-width:180px; text-align:right;">
+                            Actual cost + platform fee%
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-ghost" onclick="closeModal('product-edit-modal')">Cancel</button>
+                <button type="button" class="btn btn-primary" id="save-product-edit-btn">Save Changes</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- QR Scanner Modal -->
+    <div id="qr-scanner-modal" class="modal hidden" data-modal-persistent="true">
+        <div class="modal-card" style="max-width:480px;">
+            <div class="modal-header">
+                <h3>Scan QR Code</h3>
+                <button class="close" onclick="closeModal('qr-scanner-modal'); stopQrScanner();">×</button>
+            </div>
+            <div class="modal-body">
+                <div id="qr-scanner-container" style="position:relative; width:100%; height:320px; background:#0f172a; border-radius:8px; overflow:hidden;">
+                    <video id="qr-scanner-video" style="width:100%; height:100%; object-fit:cover;" autoplay playsinline muted></video>
+                    <div id="qr-scanner-overlay" style="position:absolute; inset:0; display:flex; align-items:center; justify-content:center; pointer-events:none;">
+                        <div style="width:200px; height:200px; border:2px dashed rgba(255,255,255,0.5); border-radius:8px;"></div>
+                    </div>
+                    <p id="qr-scanner-status" style="position:absolute; bottom:8px; left:0; right:0; text-align:center; color:#fff; font-size:0.8rem; margin:0; text-shadow:0 1px 2px rgba(0,0,0,0.5);">Initializing camera…</p>
+                </div>
+                <div id="qr-scanner-result" style="margin-top:0.75rem; font-size:0.85rem;">
+                    <div id="qr-scanner-parsed" style="display:none;">
+                        <p style="margin:0 0 0.25rem; font-weight:600;">Detected:</p>
+                        <pre id="qr-scanner-payload" style="margin:0; background:#f1f5f9; padding:0.5rem; border-radius:6px; font-size:0.75rem; overflow-x:auto;"></pre>
+                        <div id="qr-scanner-actions" style="margin-top:0.5rem; display:flex; gap:0.5rem;">
+                            <button type="button" class="btn btn-primary" id="qr-scanner-lookup-btn">Lookup in Inventory</button>
+                            <button type="button" class="btn btn-secondary" id="qr-scanner-assign-btn">Assign to Printer</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-ghost" onclick="closeModal('qr-scanner-modal'); stopQrScanner();">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/jsQR.js?v=6"></script>
+    <script src="/static/js/app.js?v=6"></script>
+    <script src="/static/js/catalogs_tab.js?v=6"></script>
+    <script src="/static/js/machines_dashboard.js?v=6"></script>
+    <script src="/static/js/spool_picker.js?v=6"></script>
+    <script src="/static/js/invoices_tab.js?v=6"></script>
+    <script src="/static/js/cost_tab.js?v=6"></script>
+    <script src="/static/js/products_tab.js?v=6"></script>
+    <script src="/static/js/settings.js?v=6"></script>
+    <script src="/static/js/scanner.js?v=6"></script>
+    <script src="/static/js/batch_scanner.js?v=6"></script>
+    <script src="/static/js/shelves_tab.js?v=6"></script>
+    <script src="/static/js/settings_tab.js?v=6"></script>
+    <script src="/static/js/qr_scanner.js?v=6"></script>
+</body>
+</html>

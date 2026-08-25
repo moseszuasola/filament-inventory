@@ -1,0 +1,2633 @@
+{
+  "brand": "R3D",
+  "source": "https://r3dprint.com",
+  "crawled_at": "2026-08-06T04:25:22Z",
+  "entry_count": 131,
+  "entries": [
+    {
+      "sku": "R3D-LAUNCH-GIFT-RANDOM-1KG",
+      "brand": "R3D",
+      "product_line": "R3D Launch Gift",
+      "material": "PLA",
+      "filament_kind": "Standard",
+      "color_name": "Multi-Color",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/r3d-launch-gift",
+      "tags": []
+    },
+    {
+      "sku": "R3DA1A101NHS",
+      "brand": "R3D",
+      "product_line": "HS PLA Pro",
+      "material": "PLA",
+      "filament_kind": "Standard",
+      "color_name": "White",
+      "color_hex": "#f2f2f2",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/hs-pla-pro-filament",
+      "tags": [
+        "HS PLA PRO",
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1A102LMS",
+      "brand": "R3D",
+      "product_line": "PLA UV-Change",
+      "material": "PLA",
+      "filament_kind": "Temperature-Change",
+      "color_name": "White-Blue",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-uv-change-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1A102NHS",
+      "brand": "R3D",
+      "product_line": "HS PLA Pro",
+      "material": "PLA",
+      "filament_kind": "Standard",
+      "color_name": "Black",
+      "color_hex": "#1a1a1a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/hs-pla-pro-filament",
+      "tags": [
+        "HS PLA PRO",
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1A102TMS",
+      "brand": "R3D",
+      "product_line": "PLA Temperature-Change",
+      "material": "PLA",
+      "filament_kind": "Temperature-Change",
+      "color_name": "Purple to Pink",
+      "color_hex": "#ec4899",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-temperature-change-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1A102WMS",
+      "brand": "R3D",
+      "product_line": "PLA Wood",
+      "material": "PLA",
+      "filament_kind": "Wood",
+      "color_name": "Dark Wood",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-wood-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1A107MHS",
+      "brand": "R3D",
+      "product_line": "HS PLA Pro Matte",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Terracotta",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/hs-pla-pro-matte-filament",
+      "tags": [
+        "HS Matte PLA Pro",
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1E101MHS",
+      "brand": "R3D",
+      "product_line": "HS PLA Pro Matte Refill",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Cold Gray",
+      "color_hex": "#6b7280",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/hs-pla-pro-matte-refill",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1E102MHS",
+      "brand": "R3D",
+      "product_line": "HS PLA Pro Matte Refill",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Navy Blue",
+      "color_hex": "#1e3a8a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/hs-pla-pro-matte-refill",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1E115MHS",
+      "brand": "R3D",
+      "product_line": "HS PLA Pro Matte Refill",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Warm Gray",
+      "color_hex": "#6b7280",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/hs-pla-pro-matte-refill",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F101MBS",
+      "brand": "R3D",
+      "product_line": "PLA Marble",
+      "material": "PLA",
+      "filament_kind": "Marble",
+      "color_name": "Marble",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-marble-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F101SLS",
+      "brand": "R3D",
+      "product_line": "PLA Silk",
+      "material": "PLA",
+      "filament_kind": "Silk",
+      "color_name": "Silk Gold",
+      "color_hex": "#d4af37",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-silk",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F102MBL",
+      "brand": "R3D",
+      "product_line": "PLA Marble",
+      "material": "PLA",
+      "filament_kind": "Marble",
+      "color_name": "Brick Red",
+      "color_hex": "#c41e3a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-marble-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F102SHS",
+      "brand": "R3D",
+      "product_line": "HS PLA Pro Silk",
+      "material": "PLA",
+      "filament_kind": "Silk",
+      "color_name": "Silk White",
+      "color_hex": "#f2f2f2",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/hs-pla-pro-silk-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F102SLS",
+      "brand": "R3D",
+      "product_line": "PLA Silk",
+      "material": "PLA",
+      "filament_kind": "Silk",
+      "color_name": "Silk White",
+      "color_hex": "#f2f2f2",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-silk",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F103SHS",
+      "brand": "R3D",
+      "product_line": "HS PLA Pro Silk",
+      "material": "PLA",
+      "filament_kind": "Silk",
+      "color_name": "Silk Black",
+      "color_hex": "#1a1a1a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/hs-pla-pro-silk-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F106MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Dark Green",
+      "color_hex": "#15803d",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F106SHS",
+      "brand": "R3D",
+      "product_line": "HS PLA Pro Silk",
+      "material": "PLA",
+      "filament_kind": "Silk",
+      "color_name": "Silk Orange",
+      "color_hex": "#f97316",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/hs-pla-pro-silk-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F107SLS",
+      "brand": "R3D",
+      "product_line": "PLA Silk",
+      "material": "PLA",
+      "filament_kind": "Silk",
+      "color_name": "Silk Champagne",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-silk",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F108SHS",
+      "brand": "R3D",
+      "product_line": "HS PLA Pro Silk",
+      "material": "PLA",
+      "filament_kind": "Silk",
+      "color_name": "Silk Copper",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/hs-pla-pro-silk-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F108SLS",
+      "brand": "R3D",
+      "product_line": "PLA Silk",
+      "material": "PLA",
+      "filament_kind": "Silk",
+      "color_name": "Silk Auratus",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-silk",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F108YLS",
+      "brand": "R3D",
+      "product_line": "PLA Glow",
+      "material": "PLA",
+      "filament_kind": "Glow in the Dark",
+      "color_name": "Glow Firefly Blue",
+      "color_hex": "#1e3a8a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-glow-filament",
+      "tags": [
+        "Glow",
+        "Glow PLA",
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F109SHS",
+      "brand": "R3D",
+      "product_line": "HS PLA Pro Silk",
+      "material": "PLA",
+      "filament_kind": "Silk",
+      "color_name": "Silk Bronze",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/hs-pla-pro-silk-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F109SLS",
+      "brand": "R3D",
+      "product_line": "PLA Silk",
+      "material": "PLA",
+      "filament_kind": "Silk",
+      "color_name": "Silk White Silver",
+      "color_hex": "#c0c0c0",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-silk",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F110SLS",
+      "brand": "R3D",
+      "product_line": "PLA Silk",
+      "material": "PLA",
+      "filament_kind": "Silk",
+      "color_name": "Silk Sakura Pink",
+      "color_hex": "#ec4899",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-silk",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F112SMS",
+      "brand": "R3D",
+      "product_line": "PLA Silk",
+      "material": "PLA",
+      "filament_kind": "Silk",
+      "color_name": "Silk Black",
+      "color_hex": "#1a1a1a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-silk",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F113SHS",
+      "brand": "R3D",
+      "product_line": "HS PLA Pro Silk",
+      "material": "PLA",
+      "filament_kind": "Silk",
+      "color_name": "Silk Grass Green",
+      "color_hex": "#15803d",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/hs-pla-pro-silk-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F114SLS",
+      "brand": "R3D",
+      "product_line": "PLA Silk",
+      "material": "PLA",
+      "filament_kind": "Silk",
+      "color_name": "Silk Red",
+      "color_hex": "#c41e3a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-silk",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F116MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Black",
+      "color_hex": "#1a1a1a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F116SHS",
+      "brand": "R3D",
+      "product_line": "HS PLA Pro Silk",
+      "material": "PLA",
+      "filament_kind": "Silk",
+      "color_name": "Silk Pink Purple",
+      "color_hex": "#7e22ce",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/hs-pla-pro-silk-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F118SHS",
+      "brand": "R3D",
+      "product_line": "HS PLA Pro Silk",
+      "material": "PLA",
+      "filament_kind": "Silk",
+      "color_name": "Silk Light Pink",
+      "color_hex": "#ec4899",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/hs-pla-pro-silk-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F120MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Magenta",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F121MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Sapphire Blue",
+      "color_hex": "#1e3a8a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F122MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte White",
+      "color_hex": "#f2f2f2",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F123MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Grey",
+      "color_hex": "#6b7280",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F124MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Yellow",
+      "color_hex": "#facc15",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F127MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Light Sky Blue",
+      "color_hex": "#1e3a8a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F128MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Cobalt Blue",
+      "color_hex": "#1e3a8a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F129MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Barbie Pink",
+      "color_hex": "#ec4899",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F132MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Skin",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F133MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Brown",
+      "color_hex": "#78350f",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F134MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Porcelain",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F136MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Lvory",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F138MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Fishbelly White",
+      "color_hex": "#f2f2f2",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F145MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Wine",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F148NMS",
+      "brand": "R3D",
+      "product_line": "PLA",
+      "material": "PLA",
+      "filament_kind": "Standard",
+      "color_name": "White",
+      "color_hex": "#f2f2f2",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F154MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Turquoise Blue",
+      "color_hex": "#1e3a8a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F161MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Glacier Blue",
+      "color_hex": "#1e3a8a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F165NLS",
+      "brand": "R3D",
+      "product_line": "PLA Translucent Youth",
+      "material": "PLA",
+      "filament_kind": "Transparent/Clear",
+      "color_name": "Transparent",
+      "color_hex": "#d1d5db",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-translucent-youth",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F166MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte White Oak",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F176MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Carbon Black",
+      "color_hex": "#1a1a1a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1F183MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Aurora Skin",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-filament",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1R102MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth Refill",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte White",
+      "color_hex": "#f2f2f2",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-refill",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1R103MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth Refill",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Grey",
+      "color_hex": "#6b7280",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-refill",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1R104MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth Refill",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Sapphire Blue",
+      "color_hex": "#1e3a8a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-refill",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1R106MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth Refill",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Orange",
+      "color_hex": "#f97316",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-refill",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DA1R107MLS",
+      "brand": "R3D",
+      "product_line": "PLA Matte Youth Refill",
+      "material": "PLA",
+      "filament_kind": "Matte",
+      "color_name": "Matte Yellow",
+      "color_hex": "#facc15",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-matte-youth-refill",
+      "tags": [
+        "PLA"
+      ]
+    },
+    {
+      "sku": "R3DALF101NFS",
+      "brand": "R3D",
+      "product_line": "PLA Pro",
+      "material": "PLA",
+      "filament_kind": "Standard",
+      "color_name": "Jade White",
+      "color_hex": "#f2f2f2",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-pro",
+      "tags": [
+        "PLA Pro"
+      ]
+    },
+    {
+      "sku": "R3DALF102NFS",
+      "brand": "R3D",
+      "product_line": "PLA Pro",
+      "material": "PLA",
+      "filament_kind": "Standard",
+      "color_name": "Light Apricot",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-pro",
+      "tags": [
+        "PLA Pro"
+      ]
+    },
+    {
+      "sku": "R3DALF104NFS",
+      "brand": "R3D",
+      "product_line": "PLA Pro",
+      "material": "PLA",
+      "filament_kind": "Standard",
+      "color_name": "Yellow",
+      "color_hex": "#facc15",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-pro",
+      "tags": [
+        "PLA Pro"
+      ]
+    },
+    {
+      "sku": "R3DALF107NFS",
+      "brand": "R3D",
+      "product_line": "PLA Pro",
+      "material": "PLA",
+      "filament_kind": "Standard",
+      "color_name": "Turquoise Green",
+      "color_hex": "#15803d",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-pro",
+      "tags": [
+        "PLA Pro"
+      ]
+    },
+    {
+      "sku": "R3DALF110NFS",
+      "brand": "R3D",
+      "product_line": "PLA Pro",
+      "material": "PLA",
+      "filament_kind": "Standard",
+      "color_name": "Light Gray",
+      "color_hex": "#6b7280",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-pro",
+      "tags": [
+        "PLA Pro"
+      ]
+    },
+    {
+      "sku": "R3DALF113NFS",
+      "brand": "R3D",
+      "product_line": "PLA Pro",
+      "material": "PLA",
+      "filament_kind": "Standard",
+      "color_name": "Cobalt Blue",
+      "color_hex": "#1e3a8a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-pro",
+      "tags": [
+        "PLA Pro"
+      ]
+    },
+    {
+      "sku": "R3DALF115NFS",
+      "brand": "R3D",
+      "product_line": "PLA Pro",
+      "material": "PLA",
+      "filament_kind": "Standard",
+      "color_name": "Gray",
+      "color_hex": "#6b7280",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-pro",
+      "tags": [
+        "PLA Pro"
+      ]
+    },
+    {
+      "sku": "R3DALF116NFS",
+      "brand": "R3D",
+      "product_line": "PLA Pro",
+      "material": "PLA",
+      "filament_kind": "Standard",
+      "color_name": "Brown",
+      "color_hex": "#78350f",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-pro",
+      "tags": [
+        "PLA Pro"
+      ]
+    },
+    {
+      "sku": "R3DALF118NFS",
+      "brand": "R3D",
+      "product_line": "PLA Pro",
+      "material": "PLA",
+      "filament_kind": "Standard",
+      "color_name": "Cocoa Brown",
+      "color_hex": "#78350f",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-pro",
+      "tags": [
+        "PLA Pro"
+      ]
+    },
+    {
+      "sku": "R3DALF122NFS",
+      "brand": "R3D",
+      "product_line": "PLA Pro",
+      "material": "PLA",
+      "filament_kind": "Standard",
+      "color_name": "Purple",
+      "color_hex": "#7e22ce",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-pro",
+      "tags": [
+        "PLA Pro"
+      ]
+    },
+    {
+      "sku": "R3DALF123NFS",
+      "brand": "R3D",
+      "product_line": "PLA Pro",
+      "material": "PLA",
+      "filament_kind": "Standard",
+      "color_name": "Dark Blue",
+      "color_hex": "#172554",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-pro",
+      "tags": [
+        "PLA Pro"
+      ]
+    },
+    {
+      "sku": "R3DALF125NFS",
+      "brand": "R3D",
+      "product_line": "PLA Pro",
+      "material": "PLA",
+      "filament_kind": "Standard",
+      "color_name": "Magenta",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-pro",
+      "tags": [
+        "PLA Pro"
+      ]
+    },
+    {
+      "sku": "R3DALF126NFS",
+      "brand": "R3D",
+      "product_line": "PLA Pro",
+      "material": "PLA",
+      "filament_kind": "Standard",
+      "color_name": "Red",
+      "color_hex": "#c41e3a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/pla-pro",
+      "tags": [
+        "PLA Pro"
+      ]
+    },
+    {
+      "sku": "R3DB3E102NLS",
+      "brand": "R3D",
+      "product_line": "ABS",
+      "material": "ABS",
+      "filament_kind": "Standard",
+      "color_name": "White",
+      "color_hex": "#f2f2f2",
+      "diameter_mm": 1.75,
+      "weight_g": 800.0,
+      "initial_net_weight_g": 800.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/abs-filament",
+      "tags": [
+        "ABS"
+      ]
+    },
+    {
+      "sku": "R3DC1A101NHS",
+      "brand": "R3D",
+      "product_line": "HS PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "White",
+      "color_hex": "#f2f2f2",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/hs-petg-filament",
+      "tags": [
+        "high speed",
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1A102NHS",
+      "brand": "R3D",
+      "product_line": "HS PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Black",
+      "color_hex": "#1a1a1a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/hs-petg-filament",
+      "tags": [
+        "high speed",
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F101MBL",
+      "brand": "R3D",
+      "product_line": "PETG Marble",
+      "material": "PETG",
+      "filament_kind": "Marble",
+      "color_name": "Cement Ash",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-marble",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F101MLS",
+      "brand": "R3D",
+      "product_line": "PETG Matte",
+      "material": "PETG",
+      "filament_kind": "Matte",
+      "color_name": "Matte Glacier Blue",
+      "color_hex": "#1e3a8a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-matte-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F101NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Black",
+      "color_hex": "#1a1a1a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F102MBL",
+      "brand": "R3D",
+      "product_line": "PETG Marble",
+      "material": "PETG",
+      "filament_kind": "Marble",
+      "color_name": "Brick Red",
+      "color_hex": "#c41e3a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-marble",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F102NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "White",
+      "color_hex": "#f2f2f2",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": 230.0,
+      "bed_temp_c": 70.0,
+      "print_speed_mm_s": null,
+      "source_url": "",
+      "tags": [
+        "MANUAL"
+      ]
+    },
+    {
+      "sku": "R3DC1F102SLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Lead Ash",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F104NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Yellow",
+      "color_hex": "#facc15",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": 70.0,
+      "print_speed_mm_s": null,
+      "source_url": "",
+      "tags": [
+        "MANUAL"
+      ]
+    },
+    {
+      "sku": "R3DC1F106MBL",
+      "brand": "R3D",
+      "product_line": "PETG Marble",
+      "material": "PETG",
+      "filament_kind": "Marble",
+      "color_name": "Marble Granite",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-marble",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F106MLS",
+      "brand": "R3D",
+      "product_line": "PETG Matte",
+      "material": "PETG",
+      "filament_kind": "Matte",
+      "color_name": "Matte Yellow",
+      "color_hex": "#facc15",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-matte-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F106NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Purple",
+      "color_hex": "#7e22ce",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F107NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Light Blue",
+      "color_hex": "#60a5fa",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F108NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Dark Blue",
+      "color_hex": "#172554",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F109NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Pink",
+      "color_hex": "#ec4899",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F110GFS",
+      "brand": "R3D",
+      "product_line": "PETG GF",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Black",
+      "color_hex": "#1a1a1a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-gf-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F110MLS",
+      "brand": "R3D",
+      "product_line": "PETG Matte",
+      "material": "PETG",
+      "filament_kind": "Matte",
+      "color_name": "Matte White",
+      "color_hex": "#f2f2f2",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-matte-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F110NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Orange",
+      "color_hex": "#f97316",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": 230.0,
+      "bed_temp_c": 70.0,
+      "print_speed_mm_s": null,
+      "source_url": "",
+      "tags": [
+        "MANUAL"
+      ]
+    },
+    {
+      "sku": "R3DC1F111MLS",
+      "brand": "R3D",
+      "product_line": "PETG Matte",
+      "material": "PETG",
+      "filament_kind": "Matte",
+      "color_name": "Matte Gunmetal Gray",
+      "color_hex": "#6b7280",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-matte-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F111NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Latte",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F112GFS",
+      "brand": "R3D",
+      "product_line": "PETG GF",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Ivory",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-gf-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F112NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Skin",
+      "color_hex": "#f5cba7",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "",
+      "tags": [
+        "MANUAL"
+      ]
+    },
+    {
+      "sku": "R3DC1F113NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Coffee",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F114MLS",
+      "brand": "R3D",
+      "product_line": "PETG Matte",
+      "material": "PETG",
+      "filament_kind": "Matte",
+      "color_name": "Matte Khaki",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-matte-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F114NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Mint",
+      "color_hex": "#98ff98",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "",
+      "tags": [
+        "MANUAL"
+      ]
+    },
+    {
+      "sku": "R3DC1F116NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Transparent/Clear",
+      "color_name": "Transparent",
+      "color_hex": "#d1d5db",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": 70.0,
+      "print_speed_mm_s": null,
+      "source_url": "",
+      "tags": [
+        "MANUAL"
+      ]
+    },
+    {
+      "sku": "R3DC1F118GFS",
+      "brand": "R3D",
+      "product_line": "PETG GF",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Cyan",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-gf-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F119NLS",
+      "brand": "R3D",
+      "product_line": "PETG Transparent",
+      "material": "PETG",
+      "filament_kind": "Transparent/Clear",
+      "color_name": "Transparent Orange",
+      "color_hex": "#f97316",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/transparent-petg-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F122GFS",
+      "brand": "R3D",
+      "product_line": "PETG GF",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Rock Gray",
+      "color_hex": "#6b7280",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-gf-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F123GFS",
+      "brand": "R3D",
+      "product_line": "PETG GF",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Dark Gray",
+      "color_hex": "#6b7280",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-gf-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F123MLS",
+      "brand": "R3D",
+      "product_line": "PETG Matte",
+      "material": "PETG",
+      "filament_kind": "Matte",
+      "color_name": "Matte Dark Navy Blue",
+      "color_hex": "#1e3a8a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-matte-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F124GFS",
+      "brand": "R3D",
+      "product_line": "PETG GF",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Transparent",
+      "color_hex": "#d1d5db",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-gf-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F127NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Bambu Green",
+      "color_hex": "#15803d",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F129NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Off White",
+      "color_hex": "#f2f2f2",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F131NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Warm Gray",
+      "color_hex": "#6b7280",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F134NLS",
+      "brand": "R3D",
+      "product_line": "PETG Marble",
+      "material": "PETG",
+      "filament_kind": "Marble",
+      "color_name": "Marble",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-marble",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F136NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Tangerine",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F137NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Chinese Red",
+      "color_hex": "#c8102e",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": 70.0,
+      "print_speed_mm_s": null,
+      "source_url": "",
+      "tags": [
+        "MANUAL"
+      ]
+    },
+    {
+      "sku": "R3DC1F139NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Blackish Green",
+      "color_hex": "#15803d",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F154NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Klein Blue",
+      "color_hex": "#1e3a8a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F171NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Cream Pink",
+      "color_hex": "#ec4899",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F183NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Faux Wood",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F186NLS",
+      "brand": "R3D",
+      "product_line": "PETG Transparent",
+      "material": "PETG",
+      "filament_kind": "Transparent/Clear",
+      "color_name": "Transparent Light Blue",
+      "color_hex": "#1e3a8a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/transparent-petg-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F187NLS",
+      "brand": "R3D",
+      "product_line": "PETG Transparent",
+      "material": "PETG",
+      "filament_kind": "Transparent/Clear",
+      "color_name": "Transparent Light Powder",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/transparent-petg-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F193NLS",
+      "brand": "R3D",
+      "product_line": "PETG Transparent",
+      "material": "PETG",
+      "filament_kind": "Transparent/Clear",
+      "color_name": "Transparent Emerald Green",
+      "color_hex": "#15803d",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/transparent-petg-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F202NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "White Oak",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DC1F207NLS",
+      "brand": "R3D",
+      "product_line": "PETG",
+      "material": "PETG",
+      "filament_kind": "Standard",
+      "color_name": "Snowy Glow",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/petg-filament",
+      "tags": [
+        "PETG"
+      ]
+    },
+    {
+      "sku": "R3DS1F103NMS",
+      "brand": "R3D",
+      "product_line": "ASA",
+      "material": "ASA",
+      "filament_kind": "Standard",
+      "color_name": "Light Blue",
+      "color_hex": "#60a5fa",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/asa",
+      "tags": [
+        "ASA"
+      ]
+    },
+    {
+      "sku": "R3DT1F109NMS",
+      "brand": "R3D",
+      "product_line": "TPU 95A",
+      "material": "TPU",
+      "filament_kind": "Standard",
+      "color_name": "White",
+      "color_hex": "#f2f2f2",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/tpu-95a-filament",
+      "tags": [
+        "TPU"
+      ]
+    },
+    {
+      "sku": "R3DT1F118NMS",
+      "brand": "R3D",
+      "product_line": "TPU 95A",
+      "material": "TPU",
+      "filament_kind": "Standard",
+      "color_name": "Black",
+      "color_hex": "#1a1a1a",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/tpu-95a-filament",
+      "tags": [
+        "TPU"
+      ]
+    },
+    {
+      "sku": "R3DT1F141NMS",
+      "brand": "R3D",
+      "product_line": "PEBA 90A",
+      "material": "TPU",
+      "filament_kind": "Standard",
+      "color_name": "White",
+      "color_hex": "#f2f2f2",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/peba-90a-filament",
+      "tags": [
+        "PEBA"
+      ]
+    },
+    {
+      "sku": "R3DT1F150NMS",
+      "brand": "R3D",
+      "product_line": "PEBA 90A",
+      "material": "TPU",
+      "filament_kind": "Standard",
+      "color_name": "Translucent Fluorescent Orange",
+      "color_hex": "#f97316",
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/peba-90a-filament",
+      "tags": [
+        "PEBA"
+      ]
+    },
+    {
+      "sku": "R3DT1F163NMS",
+      "brand": "R3D",
+      "product_line": "TPU 95A",
+      "material": "TPU",
+      "filament_kind": "Standard",
+      "color_name": "Black (Limited)",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 1000.0,
+      "initial_net_weight_g": 1000.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/tpu-95a-filament",
+      "tags": [
+        "TPU"
+      ]
+    },
+    {
+      "sku": "R3DT3F108MMS",
+      "brand": "R3D",
+      "product_line": "Matte TPU 90A",
+      "material": "TPU",
+      "filament_kind": "Matte",
+      "color_name": "Matte Light Green",
+      "color_hex": "#15803d",
+      "diameter_mm": 1.75,
+      "weight_g": 800.0,
+      "initial_net_weight_g": 800.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/matte-tpu-90a-filament",
+      "tags": [
+        "TPU"
+      ]
+    },
+    {
+      "sku": "R3DT3F109MMS",
+      "brand": "R3D",
+      "product_line": "Matte TPU 90A",
+      "material": "TPU",
+      "filament_kind": "Matte",
+      "color_name": "Matte Warm Off-White",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 800.0,
+      "initial_net_weight_g": 800.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/matte-tpu-90a-filament",
+      "tags": [
+        "TPU"
+      ]
+    },
+    {
+      "sku": "R3DT3F110MMS",
+      "brand": "R3D",
+      "product_line": "Matte TPU 90A",
+      "material": "TPU",
+      "filament_kind": "Matte",
+      "color_name": "Matte Light Purple",
+      "color_hex": "#7e22ce",
+      "diameter_mm": 1.75,
+      "weight_g": 800.0,
+      "initial_net_weight_g": 800.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/matte-tpu-90a-filament",
+      "tags": [
+        "TPU"
+      ]
+    },
+    {
+      "sku": "R3DT3F111MMS",
+      "brand": "R3D",
+      "product_line": "Matte TPU 90A",
+      "material": "TPU",
+      "filament_kind": "Matte",
+      "color_name": "Matte Cool Gray",
+      "color_hex": "#6b7280",
+      "diameter_mm": 1.75,
+      "weight_g": 800.0,
+      "initial_net_weight_g": 800.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/matte-tpu-90a-filament",
+      "tags": [
+        "TPU"
+      ]
+    },
+    {
+      "sku": "R3DT3F114MMS",
+      "brand": "R3D",
+      "product_line": "Matte TPU 90A",
+      "material": "TPU",
+      "filament_kind": "Matte",
+      "color_name": "Matte Light Nude",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 800.0,
+      "initial_net_weight_g": 800.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/matte-tpu-90a-filament",
+      "tags": [
+        "TPU"
+      ]
+    },
+    {
+      "sku": "R3DT3F115MMS",
+      "brand": "R3D",
+      "product_line": "Matte TPU 90A",
+      "material": "TPU",
+      "filament_kind": "Matte",
+      "color_name": "Matte Light Pink",
+      "color_hex": "#ec4899",
+      "diameter_mm": 1.75,
+      "weight_g": 800.0,
+      "initial_net_weight_g": 800.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/matte-tpu-90a-filament",
+      "tags": [
+        "TPU"
+      ]
+    },
+    {
+      "sku": "R3DT3F117MMS",
+      "brand": "R3D",
+      "product_line": "Matte TPU 90A",
+      "material": "TPU",
+      "filament_kind": "Matte",
+      "color_name": "Matte Soft Glow Skin",
+      "color_hex": null,
+      "diameter_mm": 1.75,
+      "weight_g": 800.0,
+      "initial_net_weight_g": 800.0,
+      "empty_spool_weight_g": null,
+      "nozzle_temp_c": null,
+      "bed_temp_c": null,
+      "print_speed_mm_s": null,
+      "source_url": "https://r3dprint.com/products/matte-tpu-90a-filament",
+      "tags": [
+        "TPU"
+      ]
+    }
+  ]
+}
